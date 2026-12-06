@@ -1,0 +1,174 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DNTE | York University</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="brand-row shell">
+    <a class="brand" href="/">DN<span>TE</span></a>
+    <span class="brand-description">Dining Navigation &amp; Time Efficiency</span>
+    <span class="campus">York University · Keele Campus</span>
+  </div>
+
+  <button class="mobile-toggle" id="mobileFilterBtn" aria-expanded="true" aria-controls="controls foodNav">
+    Hide search filters ▴
+  </button>
+
+  <div class="controls shell" id="controls">
+    <div class="location-group">
+      <button class="location" id="locBtn">
+        <small>Starting location</small>
+        <strong>
+          <span class="location-dot"></span>
+          <span id="locName">Loading…</span> ▾
+        </strong>
+      </button>
+
+      <button id="gpsBtn" class="gps">
+        ◎ <span>Use my location</span>
+      </button>
+
+      <div id="gpsStatus" class="gps-status" role="status"></div>
+    </div>
+
+    <label class="control">
+      <span>Time available</span>
+      <select id="budget">
+        <option value="0">Any time</option>
+        <option value="10">10 minutes</option>
+        <option value="15">15 minutes</option>
+        <option value="20">20 minutes</option>
+        <option value="30">30 minutes</option>
+      </select>
+    </label>
+
+    <details class="departure" id="departure">
+      <summary>
+        <small>Departure time</small>
+        <strong id="demoTime">12:30 PM ▾</strong>
+      </summary>
+
+      <div class="time-menu">
+        <strong>Toronto time</strong>
+
+        <div class="seg">
+          <button id="nowBtn" aria-pressed="false">Now</button>
+          <button id="demoBtn" aria-pressed="true">Demo time</button>
+        </div>
+
+        <label for="date">Departure date</label>
+        <input id="date" type="date" value="2026-12-07">
+
+        <label for="clock">
+          Departure time:
+          <output id="sliderTime">12:30 PM</output>
+        </label>
+
+        <input id="clock" type="range" min="0" max="1435" step="5" value="750">
+
+        <div class="presets">
+          <button data-preset="example">Lunch</button>
+          <button data-preset="rush">Coffee rush</button>
+          <button data-preset="lull">Afternoon lull</button>
+        </div>
+      </div>
+    </details>
+
+    <button id="dietBtn" class="control diet" aria-pressed="false">
+      Dietary preferences
+    </button>
+
+    <button id="refreshBtn" class="primary">
+      Find dining options
+    </button>
+  </div>
+
+  <nav class="food-nav" id="foodNav" aria-label="Food preferences">
+    <div class="shell food-inner">
+      <strong>Explore food</strong>
+      <div id="cats" class="chips"></div>
+    </div>
+  </nav>
+</header>
+
+<main class="shell main">
+
+  <section class="hero">
+    <div>
+      <small>CAMPUS DINING, SIMPLIFIED</small>
+      <h1>Good food.<br> Less waiting.</h1>
+      <p>Make the most of your time between classes.</p>
+    </div>
+
+    <div class="formula">
+      <strong>Every minute matters.</strong>
+      <div>
+        <span class="walk">Walk</span> +
+        <span class="queue">Line</span> +
+        <span class="prep">Prep</span>
+      </div>
+      <small>= Your total estimated time</small>
+    </div>
+  </section>
+
+  <section class="workspace" id="phone" data-mode="list">
+    <div class="results-head">
+      <div>
+        <h2>Explore campus dining</h2>
+        <p>Find the fastest option, not just the closest.</p>
+      </div>
+
+      <div class="seg desktop-nav">
+        <button data-view="list" aria-pressed="true">List</button>
+        <button data-view="map" aria-pressed="false">Map</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div id="searchStatus" role="status" aria-live="polite">
+        Loading campus information…
+      </div>
+
+      <label>
+        Sort by
+        <select id="sortSel">
+          <option value="fastest">Fastest</option>
+          <option value="closest">Closest</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="content"></div>
+  </section>
+
+  <footer>
+    <strong>DNTE · ITEC 4010</strong>
+    <p>
+      Prototype · Synthetic historical queue estimates, not live conditions.
+      Walking and preparation times are approximate.
+      Confirm hours and dietary options with vendors.
+    </p>
+  </footer>
+</main>
+
+<nav class="mobile-nav" aria-label="Mobile navigation">
+  <button data-view="list" aria-pressed="true">
+    <span aria-hidden="true">▦</span>Explore
+  </button>
+
+  <button data-view="map" aria-pressed="false">
+    <span aria-hidden="true">◇</span>Campus map
+  </button>
+</nav>
+
+<dialog id="sheet" aria-label="Dining information"></dialog>
+
+</body>
+</html>

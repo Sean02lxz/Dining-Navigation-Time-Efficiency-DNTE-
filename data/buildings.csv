@@ -1,0 +1,18 @@
+buildingCode,buildingName,latitude,longitude,coordinateStatus,sourceURL,notes,hasDining,establishmentCount
+CSQ,Central Square,43.7727707158,-79.5048533743,published campus reference point,https://futurestudents.yorku.ca/spring-open-house/agenda,Scott Library entrance area,true,11
+WC,Winters College,43.77648,-79.50128,nearby building proxy,https://mapcarta.com/W96021083,Winters Residence coordinates used provisionally; college is at 72 Winters Lane; verify before production,true,5
+SC,Stong College,43.77265,-79.50857,mapped building point,https://mapcarta.com/W182214986,,true,6
+IKB,Osgoode Hall Law School,43.77076,-79.50455,mapped building point,https://mapcarta.com/W15398936,,true,1
+LAS,Lassonde Building,43.77393,-79.50525,mapped building point,https://mapcarta.com/W29003909,,true,1
+CFT,Centre for Film & Theatre,43.77272,-79.50118,mapped building point,https://mapcarta.com/W29003113,,true,1
+WSC,William Small Centre,43.77291,-79.50723,mapped building point,https://mapcarta.com/W182217475,,true,1
+DB,Dahdaleh Building,43.77127,-79.50061,mapped building point,https://mapcarta.com/W29003554,,true,1
+YL,York Lanes,43.77432,-79.50153,mapped building point,https://mapcarta.com/W144346950,,true,17
+STC,First Student Centre,43.7739,-79.50297,mapped building point,https://mapcarta.com/W29003676,,true,8
+SSC,Second Student Centre,43.77144,-79.50348,mapped building point,https://mapcarta.com/W611977369,,true,1
+QUAD,The Quad / Pond Road,43.77005,-79.50018,mapped area proxy,https://mapcarta.com/W839208317,"QUAD is a local prototype code; all 21 counters use one area point, not individual storefront coordinates",true,21
+SSB,Schulich School of Business,43.7733327723,-79.4989210367,published campus reference point,https://www.futurestudents.yorku.ca/fall-open-house/agenda,"Seymour Schulich Building, McEwen Auditorium reference",true,2
+VH,Vari Hall,43.7729927314,-79.5035341954,published campus reference point,https://futurestudents.yorku.ca/spring-open-house/agenda,,false,0
+CLH,Curtis Lecture Halls,43.7731456795,-79.5049989223,published campus reference point,https://thissubdomainshouldonlyresolveifwildcard.www.future.studentsv3.uit.yorku.ca/fall-open-house/agenda,Curtis B reference,false,0
+LSB,Life Sciences Building,43.7741229715,-79.5076704025,published campus reference point,https://www.futurestudents.yorku.ca/fall-open-house/agenda,LSB 101 reference,false,0
+ACW,Accolade Building West,43.7725104118,-79.5024561882,published campus reference point,https://future.studentsv3.uit.yorku.ca/fall-open-house/agenda,Lobby reference,false,0

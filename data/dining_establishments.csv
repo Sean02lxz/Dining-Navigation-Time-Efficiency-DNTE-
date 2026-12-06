@@ -1,0 +1,77 @@
+establishmentID,name,buildingOrArea,category,cuisine,cuisineStatus,dietaryTags,dietaryStatus,sourceURL,retrievedDate,notes
+E001,Booster Juice,Central Square,Smoothies,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E002,Burrito Loco,Winters College,Quick service,Mexican,published,Halal|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E003,Central Grill,Central Square,Quick service,North American,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E004,Chef's Table,Winters College,Dining hall station,Global Cuisines,published,Halal|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E005,Chef's Table,Stong College,Dining hall station,Global Cuisines,published,Halal|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E006,Create,Winters College,Dining hall station,Italian|Southeast Asian,published,Halal|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E007,Crispy Coop,Central Square,Quick service,North American,published,Halal|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E008,Fresh Takes,Stong College,Dining hall station,Italian,published,Vegan,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E009,Grill House,Winters College,Dining hall station,North American,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E010,K-Bowl & K-Roll,Central Square,Quick service,Japanese,published,Halal|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E011,Osgoode Bistro,Osgoode Hall Law School,Cafe,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E012,Palgong Tea,Lassonde Building,Bubble tea,Korean,published,No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E013,Pasta Fresca,Central Square,Quick service,Italian,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E014,Pick N Mix,Stong College,Dining hall station,Italian|Mexican|Southeast Asian,published,Halal|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E015,Pizza Pizza,Winters College,Quick service,Global Cuisines,published,Halal|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E016,Pizza Pizza,Central Square,Quick service,North American,published,Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E017,Pizza Pizza,Stong College,Quick service,Global Cuisines,published,Halal|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E018,Starbucks,Central Square,Coffee shop,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E019,Starbucks,Centre for Film & Theatre,Coffee shop,,unknown,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E020,Stir Fry Co.,Central Square,Quick service,Southeast Asian,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E021,Stong Grill,Stong College,Dining hall station,North American,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E022,Subway,Central Square,Quick service,Global Cuisines,published,No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E023,The Orange Snail,Stong College,Restaurant,Global Cuisines,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E024,Tim Hortons,William Small Centre,Coffee shop,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E025,Tim Hortons,Central Square,Coffee shop,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E026,Tim Hortons,Dahdaleh Building,Coffee shop,North American,published,Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E027,Urban Ladle,Central Square,Quick service,Southeast Asian,published,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorku.ca/foodservices/dining-directory/,2026-12-05,
+E028,Aroma Espresso Bar,York Lanes,Coffee shop,Mediterranean,inferred,Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E029,Chaska,York Lanes,Quick service,Indian,inferred,Halal|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E030,Cucina Italian Cafe,York Lanes,Restaurant,Italian,inferred,Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E031,Firehouse Subs,York Lanes,Quick service,North American,inferred,Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E032,Hero Burgers,York Lanes,Quick service,North American,inferred,Halal,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E033,Holy Kimchi,York Lanes,Restaurant,Japanese|Korean,inferred,Halal|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E034,La Diperie,York Lanes,Dessert,Dessert,inferred,No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E035,La Prep,York Lanes,Cafe,North American,inferred,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E036,Marry Me Mochi,York Lanes,Dessert,Japanese,inferred,Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E037,Pita Land,York Lanes,Quick service,Middle Eastern,inferred,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E038,Popeyes Louisiana Kitchen,York Lanes,Quick service,North American,inferred,Halal,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E039,Qoola FRESH,York Lanes,Smoothies,North American,inferred,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E040,Sushi Shop,York Lanes,Quick service,Japanese,inferred,Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E041,Thai Express,York Lanes,Quick service,Thai,inferred,Halal|No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E042,The Campus Bubble Tea,York Lanes,Bubble tea,East Asian,inferred,No Gluten|Vegan|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E043,The Great Canadian Bagel,York Lanes,Cafe,North American,inferred,Vegetarian|No Gluten,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E044,Z-Teca Mexican Eatery,York Lanes,Quick service,Mexican,inferred,Halal|Vegetarian,published options,https://www.yorklanesmall.com/eateries,2026-12-05,
+E045,Afrospice,First Student Centre,Quick service,West African,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E046,Wendy's,First Student Centre,Quick service,North American,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E047,Jimmy the Greek,First Student Centre,Quick service,Greek,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E048,Pagoda,First Student Centre,Quick service,Chinese,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E049,Gino's Pizza,First Student Centre,Quick service,Italian,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E050,Yogen Früz,First Student Centre,Dessert,Dessert,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E051,The Islands,First Student Centre,Quick service,Caribbean,inferred,,unknown,https://yusc.ca/student-club-services/food-courts/,2026-12-05,
+E052,Break Room,First Student Centre,Restaurant,North American,inferred,,unknown,https://mybreakroom.ca/contact-us/,2026-12-05,
+E053,Break Café,Second Student Centre,Cafe,North American,inferred,,unknown,https://mybreakroom.ca/contact-us/,2026-12-05,
+E054,Pizza Studio,The Quad / Pond Road,Quick service,Italian,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E055,Meltwich Food Co.,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E056,Akashiro,The Quad / Pond Road,Restaurant,Japanese,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E057,Booster Juice,The Quad / Pond Road,Smoothies,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E058,Aroma Espresso Bar,The Quad / Pond Road,Coffee shop,Mediterranean,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E059,Mac N’ Wings,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E060,Subway,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E061,M2Go,The Quad / Pond Road,Quick service,Chinese,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E062,ChungChun Rice Dog,The Quad / Pond Road,Quick service,Korean,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E063,Chai Paan Indian Street Food,The Quad / Pond Road,Quick service,Indian,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E064,Gong Cha,The Quad / Pond Road,Bubble tea,East Asian,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E065,Osmow's Shawarma,The Quad / Pond Road,Quick service,Middle Eastern,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E066,Kajun Chicken & Seafood,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E067,Fat Bastard Burrito,The Quad / Pond Road,Quick service,Mexican,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E068,Burger King,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E069,Salus Fresh Foods,The Quad / Pond Road,Quick service,North American,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E070,OMNI Noodle,The Quad / Pond Road,Restaurant,Chinese,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E071,Crepe Delicious Café,The Quad / Pond Road,Cafe,French,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E072,Chipotle,The Quad / Pond Road,Quick service,Mexican,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E073,Insomnia Cookies,The Quad / Pond Road,Dessert,Dessert,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E074,Papa John's,The Quad / Pond Road,Quick service,Italian,inferred,,unknown,https://quadatyork.ca/community/,2026-12-05,Area-level location; confirm exact storefront and hours where unknown.
+E075,Schulich Market Café,Schulich School of Business,Cafe,,unknown,,unknown,https://www.yorku.ca/foodservices/meal-plans/,2026-12-05,
+E076,Executive Dining Room,Schulich School of Business,Restaurant,,unknown,,unknown,https://www.acc-schulichexecutiveconferencecentre.com/dining,2026-12-05,Seasonal hours; confirm access and suitability for walk-in searches.
