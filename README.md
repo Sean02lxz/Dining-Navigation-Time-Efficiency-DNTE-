@@ -151,36 +151,38 @@ to inspect establishments requiring review:
 The SQLite feedback database is automatically created
 at runtime and excluded from the public repository.
 
+
 ## Testing
 
 Run the automated test suite:
 
     python -m unittest discover -s tests -v
 
-### Automated Test Results
+### Test Results
 
-| Test Suite | Passed |
+| Test Category | Passed |
 |---|---:|
 | Original system tests | 28/28 |
 | User Report tests | 10/10 |
-| Total | 38/38 |
+| Manual frontend checks | 15/15 |
+| Total | 53/53 |
 
-- Pass rate: 100%
-- Failures: 0
-- Errors: 0
+All automated tests and manual frontend checks passed.
 
 The tests verify business rules, calculations, filtering,
-ranking, API integration, GPS processing, report validation
-and administrator review thresholds.
+ranking, API integration, GPS processing, user report
+validation and administrator review thresholds.
 
-Manual frontend testing is currently in progress.
+Manual testing verifies user interactions, navigation,
+responsive layouts and frontend functionality.
 
-Successful automated testing demonstrates software
-correctness under the tested conditions, not real-world
-waiting-time prediction accuracy.
+Successful testing demonstrates software correctness
+under the tested conditions, not real-world waiting-time
+prediction accuracy.
 
-See test_results.txt and EVALUATION.md for detailed testing
-evidence, evaluation results and known limitations.
+See test_results.txt and EVALUATION.md for testing evidence,
+evaluation results and known limitations.
+
 
 ---
 
