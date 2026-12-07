@@ -29,6 +29,8 @@ architecture and supports both desktop and mobile interfaces.
     ├── templates/       # HTML interface
     ├── tests/           # Automated backend tests
     ├── requirements.txt
+    ├── test_results.txt
+    ├── EVALUATION.md
     └── README.md
 
 ## Setup and Run Instructions
@@ -38,39 +40,45 @@ Requires Python 3.13.
 Download or clone the repository and open a terminal
 in the directory containing app.py.
 
-Create a virtual environment:
+### 1. Create a virtual environment
 
 Windows:
 
     python -m venv .venv
 
-MacOS / Linux:
+macOS / Linux:
 
     python3 -m venv .venv
 
-Activate the virtual environment.
+### 2. Activate the virtual environment
 
-Windows:
+Windows (PowerShell):
 
     .\.venv\Scripts\Activate.ps1
+
+Windows (Command Prompt):
+
+    .venv\Scripts\activate.bat
 
 macOS / Linux:
 
     source .venv/bin/activate
 
-Install the required dependencies:
+### 3. Install the required dependencies
 
     python -m pip install -r requirements.txt
 
-Run the application:
+### 4. Run the application
 
     python app.py
 
-Open the application in your browser:
+### 5. Open the application
+
+Visit the following address in your browser:
 
 http://127.0.0.1:5000
 
-No external database or API key is required.
+No external database server or API key is required.
 
 ## Implemented vs. Simulated Components
 
@@ -82,8 +90,11 @@ No external database or API key is required.
 - TTE calculation, ranking and time-budget comparison
 - Operating hours validation
 - Interactive campus schematic map
-- Google Maps directions
+- Google Maps walking directions
 - Responsive desktop and mobile interfaces
+- Session-based user reporting
+- Duplicate report prevention and submission cooldown
+- Administrator review flags for wait-time discrepancies
 
 ### Simulated or Approximated
 
@@ -93,8 +104,52 @@ No external database or API key is required.
 - GPS selects the nearest supported campus location.
 - Some operating hours and food classifications are inferred.
 
-Live queue monitoring, POS integration and user-reported
-queue updates are not implemented in this prototype.
+Live queue monitoring, POS integration and automated daily
+data retrieval are not implemented in this prototype.
+
+## User Reports and Data Integrity
+
+Users can select an establishment to visit and provide
+feedback after their estimated arrival time.
+
+Users can report whether the queue is:
+
+- Shorter than expected
+- About right
+- Longer than expected
+
+To protect data integrity, user reports are stored separately
+in SQLite and do not directly modify historical observations
+or waiting-time estimates.
+
+A review flag is generated when at least three distinct
+browser sessions report the same direction of discrepancy
+for the same establishment within 60 minutes.
+
+Administrators can investigate flagged establishments and
+collect verified observations before updating the historical
+dataset.
+
+### Reporting Restrictions
+
+- One active visit per session.
+- One report per visit.
+- A 30-minute cooldown after successful submission.
+- Reports expire 30 minutes after estimated arrival.
+- Reporting is only available in current-time mode.
+
+These restrictions reduce duplicate submissions but do not
+guarantee protection against deliberate manipulation.
+
+### Administrator Review
+
+Run the following command from the project directory
+to inspect establishments requiring review:
+
+    python -m models.services.user_report_service
+
+The SQLite feedback database is automatically created
+at runtime and excluded from the public repository.
 
 ## Testing
 
@@ -102,9 +157,30 @@ Run the automated test suite:
 
     python -m unittest discover -s tests -v
 
-Recorded results: 28 out of 28 tests passed.
+### Automated Test Results
 
-Manual frontend testing is pending.
+| Test Suite | Passed |
+|---|---:|
+| Original system tests | 28/28 |
+| User Report tests | 10/10 |
+| Total | 38/38 |
+
+- Pass rate: 100%
+- Failures: 0
+- Errors: 0
+
+The tests verify business rules, calculations, filtering,
+ranking, API integration, GPS processing, report validation
+and administrator review thresholds.
+
+Manual frontend testing is currently in progress.
+
+Successful automated testing demonstrates software
+correctness under the tested conditions, not real-world
+waiting-time prediction accuracy.
+
+See test_results.txt and EVALUATION.md for detailed testing
+evidence, evaluation results and known limitations.
 
 ---
 
