@@ -76,7 +76,20 @@ function link(url, label, cls) {
     : '';
 }
 
-const directions = o => link(o.googleMapLink,'Directions','dir');
+const directions = o => `
+  <div class="visit-actions">
+
+    ${o.reportToken ? `
+      <button class="visit-btn"
+        data-visit="${esc(o.establishmentID)}">
+        I'm going here
+      </button>
+    ` : ''}
+
+    ${link(o.googleMapLink, 'Directions', 'dir')}
+
+  </div>
+`;
 
 async function json(url, init) {
   const res = await fetch(url,init);
@@ -827,6 +840,14 @@ document.addEventListener('click', e=>{
   if (!t) return;
 
   const d = t.dataset;
+
+  if (d.visit) return startVisit(d.visit, t);
+
+  if (t.id === 'openReport') return openReport();
+
+  if (t.id === 'reportSubmit') return submitVisitReport(t);
+
+  if (t.id === 'skipVisit') return skipVisit(t);
 
   if ('close' in d) return closeSheet();
 

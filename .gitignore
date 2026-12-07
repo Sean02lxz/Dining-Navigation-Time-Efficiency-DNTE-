@@ -19,3 +19,6 @@ desktop.ini
 *.log
 *.tmp
 .pytest_cache/
+
+# Runtime user feedback database
+/data/user_reports.sqlite3*

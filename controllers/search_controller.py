@@ -1,4 +1,4 @@
-
+from controllers.report_controller import attach_report_tokens
 from flask import Blueprint, jsonify, request, render_template
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -182,4 +182,8 @@ class SearchController:
 
 
         # Return the results to the View
-        return jsonify(results)
+        response = jsonify(attach_report_tokens(results))
+
+        response.headers["Cache-Control"] = "no-store"
+
+        return response

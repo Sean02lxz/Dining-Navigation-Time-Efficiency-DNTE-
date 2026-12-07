@@ -325,3 +325,60 @@ dialog::backdrop { background:#26191f80; }
   .card { transition:none; }
   .card:hover { transform:none; }
 }
+
+/* User report interface */
+
+.visit-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.visit-btn {
+    background: var(--red);
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-weight: 700;
+    min-height: 40px;
+}
+
+.skip-report {
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    padding: 10px 12px;
+    color: var(--muted);
+}
+
+.report-notice {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    background: white;
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--red);
+    padding: 14px;
+    margin-bottom: 16px;
+    border-radius: 10px;
+}
+
+.report-notice[hidden] {
+    display: none;
+}
+
+#reportError {
+    color: var(--red);
+}
+
+@media (max-width: 700px) {
+
+    .visit-btn,
+    .skip-report {
+        min-height: 44px;
+    }
+
+}

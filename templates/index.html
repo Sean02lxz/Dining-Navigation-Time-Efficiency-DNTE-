@@ -7,6 +7,9 @@
   <title>DNTE | York University</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   <script defer src="{{ url_for('static', filename='app.js') }}"></script>
+  <script defer
+  src="{{ url_for('static', filename='report_view.js') }}">
+</script>
 </head>
 <body>
 
@@ -144,7 +147,11 @@
         </select>
       </label>
     </div>
-
+    <section id="reportNotice"
+  class="report-notice"
+  aria-live="polite"
+  hidden>
+</section>
     <div id="content"></div>
   </section>
 
