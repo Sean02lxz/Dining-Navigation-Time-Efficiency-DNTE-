@@ -40,7 +40,13 @@ in the directory containing app.py.
 
 Create a virtual environment:
 
+Windows:
+
     python -m venv .venv
+
+MacOS / Linux:
+
+    python3 -m venv .venv
 
 Activate the virtual environment.
 
